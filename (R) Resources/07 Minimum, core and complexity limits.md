@@ -147,6 +147,18 @@ answering "what's the proper way to format this" — a question that
 didn't exist before the system showed up — it has exceeded the level the
 task actually needs.
 
+This list is also confirmed by an independent case from a different
+domain: an engineer running AI agents under a similar discipline
+(plans, ADRs, roles) on a rendering-engine project found an index file
+grow from 1,438 to 11,744 words in three weeks, and a rules file with
+not a single day where it got shorter. Of the eight measures he
+introduced to stop this, only two were mechanical (a numeric cap on
+volume, a CI gate on how many settings exist) — the other six again
+relied on someone's judgment, including a "fresh" model reviewing
+growth once a week. The difference matters: a numeric cap doesn't
+degrade from habituation, while a judgment-based review risks degrading
+the same way the original problem did, just with a delay.
+
 ## The complexity growth curve
 
 Complexity doesn't grow linearly with the number of projects — it jumps
