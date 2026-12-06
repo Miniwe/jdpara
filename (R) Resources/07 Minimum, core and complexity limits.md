@@ -3,7 +3,7 @@ type: knowledge
 tags:
   - methodology
   - moc
-updated: 2026-09-19
+updated: 2026-12-07
 related: "[[00 Foundation of project structure]]"
 ---
 
@@ -93,6 +93,20 @@ vault in parallel. If it's one person with one assistant on one or two
 projects — level 3 isn't needed at all, and trying to set up a
 file-locking protocol or agent roles ahead of time is complexity with no
 problem to solve.
+
+A separate temptation shows up at this level: as the corpus grows,
+replace the files with a trainable/compressing agent memory (a module
+that compresses the whole corpus into a hidden representation for one
+specific model) instead of continuing to grow the file structure.
+Testing this on a real corpus showed the opposite of what that approach
+promises: trainable memory compresses the corpus rather than storing
+discrete facts, and on data outside the checkpoint's training
+distribution it starts inventing facts exactly where plain file search
+would simply fail to find an answer. The job this methodology's core
+solves — persistence of verifiable discrete facts across independent
+runs of different models — is already handled by plain files, readable
+with `grep`, no training and no GPU required; extra infrastructure here
+is the same diagnosis as above: complexity with no problem to solve.
 
 ## Diagnosis: the system has become a burden, not a help
 

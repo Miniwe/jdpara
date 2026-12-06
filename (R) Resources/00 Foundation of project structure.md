@@ -3,7 +3,7 @@ type: knowledge
 tags:
   - methodology
   - moc
-updated: 2026-09-19
+updated: 2026-12-07
 related: "[[01 Scaling the foundation]]"
 ---
 
@@ -105,7 +105,12 @@ this:
   file shouldn't exist.
 - **Every decision has "Rationale" and "Rejected alternatives."** The AI
   doesn't make decisions for the human: it files decisions with status
-  `proposed`, and moving to `accepted` is a human action.
+  `proposed`, and moving to `accepted` is a human action. The criteria
+  options are compared against are named before the options are
+  scored, not after — otherwise "rationale" risks being a post-hoc fit
+  around whatever was already chosen, not an actual comparison (checked
+  in practice: this property wasn't found in any of more than ten
+  comparable planning systems for AI agents — not assumed).
 - **Sources (`10-sources`) are read-only.** An error in a source is a
   fact about the source, not a reason to fix it — it gets recorded in a
   knowledge note instead.

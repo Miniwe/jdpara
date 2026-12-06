@@ -18,6 +18,16 @@ The specific action or file that will appear/change depending on what
 the answer turns out to be. If nothing would change — the question
 shouldn't exist.
 
+## Criteria for the answer
+
+What exact fact needs to be obtained, at what precision, whose
+confirmation is needed. Next to each criterion — **what confirms it**:
+a link to a file, a measurement, a quote from a conversation, a date. A
+criterion with no confirmation counts as unmet, even if "it looks right
+on the face of it."
+
+- criterion — what confirms it:
+
 ## Context
 
 Links to the source fact the question arose from — a file, a

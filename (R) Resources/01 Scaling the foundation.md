@@ -52,8 +52,8 @@ A practical role layout on top of this structure:
 System prompts for each role live not in a human's head or in chat, but
 as files: `.claude/agents/` holds one Markdown file per role
 (frontmatter with available tools, body as the system prompt). This is a
-native Claude Code mechanism, not a custom layer — real projects
-(Arkhitsyn, GoalScorer) are already built this way. A role stays
+native Claude Code mechanism, not a custom layer — real projects are
+already built this way. A role stays
 reproducible across session restarts and doesn't depend on who happened
 to phrase it.
 
